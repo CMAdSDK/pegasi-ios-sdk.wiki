@@ -1,5 +1,5 @@
 Welcome to the pegasi-ios-sdk wiki!
-## [Download SDK](https://github.com/CMAdSDK/android_sdk.git)
+## [Download SDK](https://github.com/CMAdSDK/pegasi-ios-sdk)
 
 
 ### Hello PEGASI SDK
