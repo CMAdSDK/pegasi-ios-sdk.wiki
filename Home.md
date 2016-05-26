@@ -1,5 +1,5 @@
 Welcome to the pegasi-ios-sdk wiki!
-## [Download SDK](https://github.com/CMAdSDK/pegasi-ios-sdk)
+## [Download SDK](https://github.com/CMAdSDK/pegasi-ios-sdk/tree/master/CheetahMobileAds)
 
 
 ### Hello PEGASI iOS-SDK
