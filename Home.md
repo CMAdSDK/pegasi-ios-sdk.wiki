@@ -4,6 +4,7 @@ Welcome to the pegasi-ios-sdk wiki!
 
 ### Hello PEGASI SDK
   - [Getting Started|Getting Started]
+  - [Getting Started|Getting Started](https://github.com/CMAdSDK/pegasi-ios-sdk) 
 
 ### Integrating the PEGASI SDK
 
